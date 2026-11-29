@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Política de Privacidade · Solutions Digital</title>
+<style>
+:root{--bg:#F1F5F9;--soft:#fff;--line:#E2E8F0;--ink:#1E293B;--mut:#64748B;--ac:#0F766E;--ac2:#0369A1;--on:#fff;--hd:#fff;--tag:rgba(15,118,110,.1);--warn:#B45309;--wbg:rgba(180,83,9,.1);--bl:#0369A1;--blbg:rgba(3,105,161,.1);box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0F141B;--soft:#161D27;--line:#243041;--ink:#D5DBE5;--mut:#8A96A8;--ac:#2DD4BF;--ac2:#38BDF8;--on:#06231F;--hd:#0B1016;--tag:rgba(45,212,191,.14);--warn:#FBBF24;--wbg:rgba(251,191,36,.12);--bl:#38BDF8;--blbg:rgba(56,189,248,.13)}}
+:root[data-theme="dark"]{--bg:#0F141B;--soft:#161D27;--line:#243041;--ink:#D5DBE5;--mut:#8A96A8;--ac:#2DD4BF;--ac2:#38BDF8;--on:#06231F;--hd:#0B1016;--tag:rgba(45,212,191,.14);--warn:#FBBF24;--wbg:rgba(251,191,36,.12);--bl:#38BDF8;--blbg:rgba(56,189,248,.13)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.6 "Segoe UI",-apple-system,Roboto,"Helvetica Neue",Arial,sans-serif}
+a{color:var(--ac)}
+.top{background:var(--hd);border-bottom:1px solid var(--line);display:flex;align-items:center;gap:12px;padding:12px 20px}
+.top img{width:36px;height:36px;border-radius:9px}
+.top b{display:block;font-size:15px}.top small{color:var(--mut);font-size:12px}
+.sp{flex:1}
+button{font:inherit;cursor:pointer}
+.bt{background:transparent;color:var(--ink);border:1px solid var(--line);border-radius:9px;padding:7px 12px;font-size:13px;font-weight:600}
+.bt:hover{border-color:var(--ac);color:var(--ac)}
+.wrap{display:grid;grid-template-columns:210px minmax(0,1fr);gap:20px;max-width:1080px;margin:0 auto;padding:20px}
+.rail{background:var(--hd);border:1px solid var(--line);border-radius:12px;padding:8px;align-self:start;display:flex;flex-direction:column;gap:2px;position:sticky;top:12px}
+.rail button{background:none;border:0;color:var(--mut);text-align:left;padding:10px 12px;border-radius:8px;font-size:14px;font-weight:600}
+.rail button:hover{background:var(--tag);color:var(--ink)}
+.rail button[aria-current="true"]{background:var(--tag);color:var(--ac)}
+h1{font-size:26px;margin:0 0 4px;letter-spacing:-.02em}h2{font-size:19px;margin:0 0 6px}h3{font-size:15px;margin:0 0 4px}
+.lead{color:var(--mut);margin:0 0 18px}
+.card{background:var(--soft);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin-bottom:14px}
+.kp{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-bottom:14px}
+.kp div{background:var(--soft);border:1px solid var(--line);border-radius:12px;padding:14px}
+.kp strong{display:block;font-size:30px;line-height:1.1;color:var(--ac)}.kp span{font-size:12.5px;color:var(--mut)}
+.ok{background:var(--tag);color:var(--ac)}.lc{background:var(--blbg);color:var(--bl)}.tc{background:var(--wbg);color:var(--warn)}
+.tg{display:inline-block;font-size:11.5px;font-weight:700;padding:2px 9px;border-radius:999px;white-space:nowrap}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}
+.chips button{background:transparent;color:var(--mut);border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:13px;font-weight:600}
+.chips button[aria-pressed="true"]{background:var(--tag);color:var(--ac);border-color:var(--ac)}
+.row{border:1px solid var(--line);border-radius:10px;margin-bottom:8px;background:var(--soft)}
+.row>button{width:100%;display:flex;align-items:center;gap:10px;background:none;border:0;color:var(--ink);padding:12px 14px;text-align:left;font-weight:600;font-size:14px}
+.row>button span.t{flex:1}
+.row>button::after{content:"+";color:var(--mut);font-size:18px}
+.row>button[aria-expanded="true"]::after{content:"−"}
+.row .d{padding:0 14px 14px;color:var(--mut);font-size:14px}.row .d p{margin:6px 0}
+details{border:1px solid var(--line);border-radius:10px;margin-bottom:8px;background:var(--soft)}
+summary{padding:12px 14px;font-weight:600;cursor:pointer}
+details p{margin:0;padding:0 14px 14px;color:var(--mut);font-size:14px}
+code{background:var(--tag);color:var(--ac);padding:1px 6px;border-radius:5px;font-size:13px}
+ul.l{margin:6px 0 0;padding-left:20px;color:var(--mut)}ul.l li{margin:4px 0}
+.ph{background:var(--wbg);color:var(--warn);padding:1px 6px;border-radius:5px;font-weight:600}
+.ft{color:var(--mut);font-size:12.5px;text-align:center;padding:10px 20px 26px}
+@media (max-width:760px){.wrap{grid-template-columns:1fr;padding:14px}.rail{flex-direction:row;overflow-x:auto;position:static}.rail button{white-space:nowrap}}
+@media print{.rail,.top .bt,.chips{display:none}.sec[hidden]{display:block}.wrap{display:block}.card,.row{break-inside:avoid}.row .d{display:block!important}}
+</style></head><body>
+<header class="top"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADAAAAAwCAYAAABXAvmHAAAGOklEQVR4nNWaP2wkZxnGf883M7veXdtxfI59CafTCZ0I0kGBqBDN1aRBEBokCmhSkYIUKc9IaRMhJFpooggSJUQiEQXQUyBRICNAChHIcH98se/s3bXXM/O9KWZ2PDOePfu8u5B7rZG1M9988zzv+33vvH9GNEsApAC93sa6WvZN83oB2Q3gCtCecN+0MgK2MW3J2Yd2rPcHg7v36pjKokngu921Z2npFaHvSnoWwAzA5oT9BJJyVGZ227C3OLbXh8P7t2kgUScQAOniU898x+R+KumymQfwpfFNpGcpxomWnOQwszsy/3L/4c471Ei4OvjuyvotnHsbuGzmk3wylx/zBk/+jPHzLMdwGefe7q6s38rBB+XBACGQdFfWbznnNs37pDTJZ0E84OVc6L3fHD6492NyzOJk2XwL5941szi/+L/Q9uOIAYmkCO+/3X+48x4QCHC93saaRbYlWM0HT695NfC3qR2ABzDYVawbg8Hd+w7wFvlXndxaPmA68M6BGRbHWJJkRxyD99m16cQB3smtWeRfBbyWlp67lAbx34Qu5YMuvnQk/HCI6/UIFhcxnzkvOYcfDEgPDnC93rSWyJ25fRKk0RfDRMmLgdyaZf7y4irKQS7dvMn6yz/E9RYxMzCQHDYacf8XP+fB+7/OSHh/9pzNInIrJEpeVO/p9d8IvZATCM66u3lKYXFMtLHOtTffJHhqBX90hHLPKzOIWgjx8fe/x9Fft9BCB+zCJFJJzrAPHWY3zGzsey8mEjYa0b52jWB5Gb+/D4nHkgSSBEs9/qCPwoiFLzyPH42Qm8rJOTMTZjdC0JUxjGlmRMJSD95AAUhoPKUJXAAIS9JmD/WYT8v/XXFANO1s1WnzZVMGX+hGswBfliic5WwZ2JIp6+DhdCzY5FqNc++P2RIg072h0+CNgmBxDsMfDnKw42sGcrh251zPmzmBE6mBp2QdCfMpyLH0lZsEy6vZbzKXG39ym8N//DlbbmcsudkTsFz7qoIf/2WbO4uYL33jB/S+9DUsiSklASiM2P/jb9n7/S9Rq/3IF98cos3TmlflmvDJiPZzn6fz/FdJD/bwhwP8sJ8dh33SwT69L3+dcHWjSq5BHs8CdU2cMvEk8KK6lAxFLbBsGU0CmI15dNhxPgLeMg9Yc1qWekjSmjNTcRTgrboPsput+rtJzhEznU3AG+q0ia5fxXXaxZxSRiDZvku6s1txIln8UwJfITZbOZuAILp+leDpZSxOUMncikR0/Sp2NML3+zWg8wcPZ21iMxSFqLOAxUlxrjiSFDmhXhfzY7XnS6cJvM2exPm8kFnzRlPpev6Krb6L6+Bnb4nZu9HKhq1qfh6LaLYECqdR9jZj8PPZB3N6kVU3sf7ve+CxpL5s6uA/03ugGnWezgmeGAs8IqGZcW14LgQmJjRzKGzPnEAl/pmQE8xS5rOEKmDrCc1sN/PsEppaAlOcLG1ozckC8eymK4fI9WCOoig4Q4kd2Hbp6Y/GNkmUJSnj2k+lx0IO3xuYkAspxdvNMf84V5icieU32bZD2pJknLSRKsAsTiCOIWyoOjqXBaaDIWq1if/z76zqttAtZWQOTLh2BzPj6J9/x7U6JHv3sCTOsq4yWzO00MEP90n3d1EQNpH0kgxpy/mUD5j0lpHAjPijbWx4eJqA9yQfb+MfHuA6XUb/+og7P3kN3z9AcllN1GcP90dH3PnZawz+8ieCpRXi+//lwR9+hT8+ZJxmji2T7u2w+7u3spJLc0legHzKB+crr3sPQYAWWifKEhCn2OgYAlcQ9sM+0cbnCFdWsTQvlbiAZH+P+M42rtMrxtroiGB5FdddPKlWO0e6v4s/HEyqSFTK6wLorjzzulPwo7yhdtozjRVUL4lLRUOjEOew+BhLTrI3M0NBiFqt6hxyWBqfmldBmO2n5upcIrnQW/rG8MHOK2IeLaZxtaJsrXEW1zS2LpOT+cYWkwaDu/ec2UuSHFkbczpfZ5Zp1fLD+8mgyinqJJL5SPK+gDN7Ke/gF4DD/sOd97zZppyL8nMX7j7MQTyQyrnIm23mHcoQSMv2KxrdTtrMPytI8vPzKSmcLQakoFACbzbuERfd+jqwJ+5TgyYwT/THHmN5Yj63+RQYcw9YLuyD4gAAAABJRU5ErkJggg==" alt="Solutions Digital"><div><b>Solutions Digital</b><small>Política de Privacidade · versão 1.7.6 · atualizada em 28 de novembro de 2026</small></div><span class="sp"></span><button class="bt" id="tema" type="button">Tema</button><button class="bt" onclick="window.print()" type="button">Imprimir ou salvar PDF</button></header>
+<div class="wrap">
+<nav class="rail" aria-label="Seções" id="rail"></nav>
+<main>
+
+<section class="sec" id="resumo">
+<h1>Sua privacidade, em resumo</h1>
+<p class="lead">A extensão Solutions Digital é uma central de condomínio. Esta política explica quais dados ela usa, onde ficam e como você controla tudo.</p>
+<div class="kp"><div><strong>0</strong><span>Anúncios ou rastreadores</span></div><div><strong>0</strong><span>Dados vendidos a terceiros</span></div><div><strong>3</strong><span>Serviços externos usados</span></div><div><strong>4</strong><span>Grupos de permissão</span></div></div>
+<div class="card"><h3>O que você precisa saber</h3><ul class="l"><li>Os dados são usados <b>somente</b> para a central funcionar: reservas, recados, contatos, agenda e afins.</li><li>Não vendemos dados, não exibimos anúncios e não criamos perfis de comportamento.</li><li>A planilha de moradores é lida e guardada <b>apenas no seu computador</b>.</li><li>A extensão só atua nos sites que você libera ao clicar no ícone.</li><li>Todo o código está dentro do pacote da extensão. Nenhum código é baixado de fora.</li></ul></div>
+<div class="card"><h3>Uso limitado de dados</h3><p style="margin:6px 0 0;color:var(--mut)">O uso das informações recebidas pela extensão segue a Política de Dados do Usuário dos Serviços da Web do Chrome, incluindo os requisitos de uso limitado. Os dados não são transferidos a terceiros, exceto para operar a extensão, cumprir a lei ou com o seu consentimento.</p></div>
+</section>
+
+<section class="sec" id="dados" hidden>
+<h1>Dados tratados</h1>
+<p class="lead">Filtre por onde cada informação fica e toque em um item para ver os detalhes.</p>
+<div class="chips" id="chips"></div><div id="rows"></div>
+</section>
+
+<section class="sec" id="uso" hidden>
+<h1>Uso e compartilhamento</h1>
+<p class="lead">Para que usamos os dados e com quem eles passam.</p>
+<div class="card"><h3>Finalidades</h3><ul class="l"><li>Autenticar o acesso e manter a sessão ativa.</li><li>Sincronizar reservas, recados, falhas, manutenções e câmeras entre os usuários autorizados da central.</li><li>Exibir contatos, áreas, serviços e emergências cadastrados pelo condomínio.</li><li>Montar mensagens prontas para envio por WhatsApp, a pedido do usuário.</li></ul></div>
+<div class="card"><h3>Serviços de terceiros</h3><ul class="l"><li><b>Google Firebase</b> (Authentication e Cloud Firestore): login e banco de dados compartilhado. <a href="https://policies.google.com/privacy" rel="noopener noreferrer">Política do Google</a>.</li><li><b>WhatsApp</b>: ao tocar em um botão de mensagem, a extensão abre um link <code>wa.me</code> com o texto pronto. O envio é feito por você, no WhatsApp. <a href="https://www.whatsapp.com/legal/privacy-policy" rel="noopener noreferrer">Política do WhatsApp</a>.</li></ul></div>
+<div class="card"><h3>O que não fazemos</h3><ul class="l"><li>Não vendemos nem alugamos dados pessoais.</li><li>Não usamos dados para publicidade, análise de crédito ou fins alheios à central.</li><li>Não usamos ferramentas de análise de uso nem cookies de rastreamento.</li></ul></div>
+<div class="card"><h3>Guarda e exclusão</h3><ul class="l"><li>Os registros na nuvem ficam até serem apagados. A tela <b>Gerenciamento de dados</b> remove registros antigos por mês ou por ano.</li><li>Ao tocar em <b>Sair da conta</b>, a sessão é encerrada e removida do navegador.</li><li>Ao desinstalar a extensão, os dados locais são removidos pelo navegador.</li></ul></div>
+</section>
+
+<section class="sec" id="permissoes" hidden>
+<h1>Permissões do navegador</h1>
+<p class="lead">Por que cada permissão existe. Toque para abrir.</p>
+<details><summary>storage</summary><p>Guarda no seu computador o tema, os favoritos, a sessão de login e, no modo sem nuvem, os registros da central.</p></details>
+<details><summary>activeTab</summary><p>Permite abrir o painel na aba em que você clicou no ícone da extensão.</p></details>
+<details><summary>scripting</summary><p>Insere o painel e, quando você abre a tela Moradores, o leitor de planilhas que já vem dentro do pacote da extensão.</p></details>
+<details><summary>Acesso aos serviços do Google</summary><p>Endereços <code>identitytoolkit.googleapis.com</code>, <code>securetoken.googleapis.com</code> e <code>firestore.googleapis.com</code>, usados apenas para login e para ler e gravar os dados da central.</p></details>
+<details><summary>Sites que você libera (opcional)</summary><p>A permissão para outros sites só é pedida quando você clica no ícone para liberar um site. Sem a sua autorização, a extensão não age nele. Você pode revogá-la a qualquer momento nas configurações da extensão.</p></details>
+</section>
+
+<section class="sec" id="direitos" hidden>
+<h1>Seus direitos</h1>
+<p class="lead">Em conformidade com a Lei Geral de Proteção de Dados (LGPD, Lei 13.709/2018).</p>
+<div class="card"><h3>Você pode solicitar</h3><ul class="l"><li>Confirmação de que há tratamento de dados e acesso a eles.</li><li>Correção de dados incompletos ou desatualizados.</li><li>Eliminação de dados pessoais tratados com base no seu consentimento.</li><li>Informações sobre com quem os dados são compartilhados.</li><li>Revogação do consentimento a qualquer momento.</li></ul></div>
+<div class="card"><h3>Responsabilidade pelos dados cadastrados</h3><p style="margin:6px 0 0;color:var(--mut)">O condomínio que usa a central decide quais dados de moradores e contatos cadastra e responde por eles. A Solutions Digital fornece a ferramenta e trata os dados apenas para o seu funcionamento.</p></div>
+<div class="card"><h3>Crianças</h3><p style="margin:6px 0 0;color:var(--mut)">A extensão não é destinada a menores de 18 anos e não coleta dados de crianças de forma intencional.</p></div>
+</section>
+
+<section class="sec" id="contato" hidden>
+<h1>Contato e alterações</h1>
+<p class="lead">Fale com a gente sobre privacidade ou para exercer seus direitos.</p>
+<div class="card"><h3>Responsável</h3><p style="margin:6px 0 0;color:var(--mut)">Solutions Digital<br>E-mail: <a href="mailto:solutionsdigital282@gmail.com">solutionsdigital282@gmail.com</a></p></div>
+<div class="card"><h3>Alterações desta política</h3><p style="margin:6px 0 0;color:var(--mut)">Podemos atualizar este texto quando a extensão mudar. A data no topo da página indica a última revisão. Mudanças relevantes serão informadas na página da extensão na Chrome Web Store.</p></div>
+</section>
+
+</main></div>
+<div class="ft">Solutions Digital · Política de Privacidade · versão 1.7.6</div>
+<script>
+var S=[["resumo","Resumo"],["dados","Dados tratados"],["uso","Uso e compartilhamento"],["permissoes","Permissões"],["direitos","Seus direitos"],["contato","Contato"]];
+var D=[
+["Login: e-mail e senha","nuvem","Para entrar na central.","O e-mail e a senha são enviados ao Google Firebase Authentication só para validar o acesso. A extensão não guarda a senha. No navegador ficam o e-mail e as chaves de sessão, que são apagadas ao sair da conta."],
+["Reservas, recados, falhas, manutenções, câmeras e imagens","nuvem","Registros da rotina do condomínio.","Quando há login, ficam no Google Cloud Firestore e são compartilhados entre os usuários autorizados. Podem conter nome do morador, apartamento, horários e textos digitados por você."],
+["Configuração da central","nuvem","Áreas, contatos, serviços e emergências.","Cadastrados pelo condomínio e lidos do Firestore para exibir as telas. Contêm nomes e telefones de contatos profissionais."],
+["Lista de moradores (planilha .xlsx)","local","Fica somente neste computador.","O arquivo é lido no navegador e guardado no armazenamento local (IndexedDB). Não é enviado à nuvem nem a terceiros. Você pode exportar ou apagar a lista na própria tela."],
+["Preferências","local","Tema claro ou escuro e contatos favoritos.","Guardadas no armazenamento local da extensão, no seu navegador."],
+["Mensagens por WhatsApp","terceiro","Link wa.me com texto pronto.","A extensão apenas monta o link e o abre quando você toca no botão. A mensagem só é enviada se você confirmar no WhatsApp."]];
+var N={nuvem:"Nuvem (Google)",local:"Neste computador",terceiro:"Terceiro (WhatsApp)"},C={nuvem:"tc",local:"ok",terceiro:"lc"},f="todos";
+function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e}
+function rail(){var r=document.getElementById("rail");S.forEach(function(s){var b=el("button",null,s[1]);b.type="button";b.dataset.s=s[0];b.onclick=function(){location.hash=s[0]};r.appendChild(b)})}
+function show(){var h=(location.hash||"#resumo").slice(1);if(!S.some(function(s){return s[0]===h}))h="resumo";document.querySelectorAll(".sec").forEach(function(s){s.hidden=s.id!==h});document.querySelectorAll("#rail button").forEach(function(b){b.setAttribute("aria-current",String(b.dataset.s===h))})}
+function chips(){var c=document.getElementById("chips");c.textContent="";[["todos","Todos"],["local","Neste computador"],["nuvem","Na nuvem"],["terceiro","Terceiros"]].forEach(function(o){var n=o[0]==="todos"?D.length:D.filter(function(d){return d[1]===o[0]}).length;var b=el("button",null,o[1]+" ("+n+")");b.type="button";b.setAttribute("aria-pressed",String(f===o[0]));b.onclick=function(){f=o[0];chips();rows()};c.appendChild(b)})}
+function rows(){var r=document.getElementById("rows");r.textContent="";D.filter(function(d){return f==="todos"||d[1]===f}).forEach(function(d){var w=el("div","row"),b=el("button");b.type="button";b.setAttribute("aria-expanded","false");b.appendChild(el("span","t",d[0]));b.appendChild(el("span","tg "+C[d[1]],N[d[1]]));var x=el("div","d");x.hidden=true;x.appendChild(el("p",null,d[2]));x.appendChild(el("p",null,d[3]));b.onclick=function(){var o=b.getAttribute("aria-expanded")==="true";b.setAttribute("aria-expanded",String(!o));x.hidden=o};w.appendChild(b);w.appendChild(x);r.appendChild(w)})}
+function tema(){var t=document.getElementById("tema"),R=document.documentElement;try{var v=localStorage.getItem("tema");if(v)R.dataset.theme=v}catch(e){}t.onclick=function(){var d=R.dataset.theme?R.dataset.theme==="dark":matchMedia("(prefers-color-scheme: dark)").matches;R.dataset.theme=d?"light":"dark";try{localStorage.setItem("tema",R.dataset.theme)}catch(e){}}}
+rail();chips();rows();tema();show();addEventListener("hashchange",show);
+</script></body></html>
